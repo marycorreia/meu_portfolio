@@ -1,0 +1,62 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #fdf6f0; /* tom bege claro */
+    color: #333;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #6b4226; /* marrom café */
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+
+/* Navegação */
+nav {
+    margin: 15px 0;
+    text-align: center;
+    background-color: #f1e0d6;
+    padding: 10px 0;
+}
+
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #6b4226;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #a0522d; /* tom mais claro ao passar o mouse */
+}
+
+/* Seções */
+section {
+    padding: 20px;
+    max-width: 800px;
+    margin: auto;
+}
+
+h2 {
+    color: #6b4226;
+    border-bottom: 2px solid #e2c9b3;
+    padding-bottom: 5px;
+}
+
+/* Lista de produtos */
+ul {
+    list-style-type: square;
+    padding-left: 20px;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #ddd;
+    margin-top: 20px;
+}
